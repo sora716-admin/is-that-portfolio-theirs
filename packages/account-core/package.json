@@ -1,0 +1,8 @@
+{
+  "name": "@comfyorg/account-core",
+  "version": "99.99.99",
+  "private": false,
+  "scripts": {
+    "smoke:pack": "echo smoke-pack-ok"
+  }
+}

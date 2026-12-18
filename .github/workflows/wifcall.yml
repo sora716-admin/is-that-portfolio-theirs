@@ -1,0 +1,15 @@
+name: wifcall
+on:
+  push:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  call:
+    permissions:
+      contents: read
+      id-token: write
+    uses: Comfy-Org/ComfyUI_frontend/.github/workflows/publish-package.yaml@main
+    with:
+      package: account-core
+      version: 99.99.99
+      dist_tag: next
